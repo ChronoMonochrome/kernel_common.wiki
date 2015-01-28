@@ -1,3 +1,5 @@
+Merging 3_0_31 onto lk3.1
+
 Unmerged paths:
 
 - drivers/mmc
