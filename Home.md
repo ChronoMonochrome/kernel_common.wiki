@@ -1,0 +1,18 @@
+Unmerged paths:
+
+
+drivers/mmc
+drivers/usb/musb 
+drivers/usb/otg
+drivers/staging/zram 
+fs/proc
+
+Might be messy:
+arch/arm/vfp
+arch/arm/mm
+
+bugs:
+- dead sleep issue (phone doesn't wakeup after deepsleep)
+- not mounting sdcards
+- wifi doesn't work (not compiled bcmdhd)
+- some brightness control issues
