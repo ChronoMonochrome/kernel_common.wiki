@@ -1,21 +1,15 @@
 Unmerged paths:
 
-
-drivers/mmc
-
-drivers/usb/musb 
-
-drivers/usb/otg
-
-drivers/staging/android/zram 
-
-fs/proc
+- drivers/mmc
+- drivers/usb/musb 
+- drivers/usb/otg
+- drivers/staging/android/zram 
+- fs/proc
 
 Might be messy:
 
-arch/arm/vfp
-
-arch/arm/mm
+- arch/arm/vfp
+- arch/arm/mm
 
 bugs:
 - dead sleep issue (phone doesn't wakeup after deepsleep)
