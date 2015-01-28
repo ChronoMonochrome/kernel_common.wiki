@@ -16,5 +16,6 @@ Might be messy:
 bugs:
 - dead sleep issue (phone doesn't wakeup after deepsleep)
 - not mounting sdcards
+- usb doesn't work
 - wifi doesn't work (not compiled bcmdhd)
 - some brightness control issues
