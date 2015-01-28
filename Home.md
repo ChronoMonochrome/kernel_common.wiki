@@ -9,7 +9,7 @@ Unmerged paths:
 Might be messy:
 
 - arch/arm/vfp
-- arch/arm/mm
+- arch/arm/mm (half-merged)
 
 bugs:
 - dead sleep issue (phone doesn't wakeup after deepsleep)
