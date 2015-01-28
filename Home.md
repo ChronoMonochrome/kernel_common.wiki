@@ -12,9 +12,7 @@ Unmerged paths:
 Might be messy:
 
 - arch/arm/vfp
-- arch/arm/mm (half-merged)
-
-- arch/arm/kernel, mm, common, include, - reverted to LK3.1-rc1 - files taken from LK3.1 doesn't work.
+- arch/arm/kernel, mm, common, include, - reverted to LK3.1-rc1 - files taken from LK3.1 doesn't work. Some files reverted to 3.0.31.
 
 bugs:
 - dead sleep issue (phone doesn't wakeup after deepsleep) - probably due to missing ARM_ERRATA_764369 fix
