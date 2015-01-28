@@ -2,13 +2,19 @@ Unmerged paths:
 
 
 drivers/mmc
+
 drivers/usb/musb 
+
 drivers/usb/otg
-drivers/staging/zram 
+
+drivers/staging/android/zram 
+
 fs/proc
 
 Might be messy:
+
 arch/arm/vfp
+
 arch/arm/mm
 
 bugs:
