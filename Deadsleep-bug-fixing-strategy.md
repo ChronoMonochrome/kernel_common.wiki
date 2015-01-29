@@ -10,6 +10,6 @@ For now I thinking about following fixing strategy:
 
 1.2.1) if applying incremental patches solves the problem, there's only way to find which change is fix.
 
-2) if bug occurs in lk3.0.31 then we should check whether [bootloop fix](github.com/ChronoMonochrome/kernel_common/wiki/LK3.x--bootloop-fix) caused it or not - we have to use arch/arm/* files from XXLQL 3.0.31 tree instead.
+2) if bug occurs in lk3.0.31 then we should check whether [bootloop fix](http://github.com/ChronoMonochrome/kernel_common/wiki/LK3.x--bootloop-fix) caused it or not - we have to use arch/arm/* files from XXLQL 3.0.31 tree instead.
 
 3) if bug still not fixed, here's remained hard part of work - we chould check and merge changes between LK3.0.31 and XXLQL.
