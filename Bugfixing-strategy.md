@@ -3,7 +3,7 @@ Some changes in ours LK3.1 tree introduced major bugs:
 - wifi doesn't work
 - usb doesn't work
 
-As it turned out, 3.0.31(XXLQL) doesn't have these bugs. Unfortunalely changes between 3.0.31 and LK3.1 are too big to try use git bisect to fix it. 
+As it turned out, 3.0.31(XXLQL) doesn't have these bugs. Unfortunately changes between 3.0.31 and LK3.1 are too big to try use git bisect to fix it. 
 For now I thinking about following fixing strategy:
 
 1) try to boot LK3.0 from android sources and check whether bug exists or not {done, all bugs presents} -> 1.2
