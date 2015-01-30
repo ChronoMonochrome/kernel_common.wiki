@@ -19,5 +19,5 @@ Theoretically these branches should be same - but probably they won't, and only 
 
 
 EDIT.
-What's blowed up(more coming):
+**What's blowed up(more coming):**
 error: could not apply 8dc9c79... PM / Runtime: Automatically retry failed autosuspends {lk3.0.10}
