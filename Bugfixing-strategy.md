@@ -12,7 +12,12 @@ For now I thinking about following fixing strategy:
 
 1.2) apply 3.0.1-3.0.31 incremental patches to LK3.0, to turn out whether here is fix or not.
 
-1.2.1) if applying incremental patches solves the problem, there's only way to find which change is fix.
+1.2.1) if applying incremental patches solved the problem, there's only way to find which change is fix.
 
 2) if bugs still not fixed, here's remained hard part of work - we should check and merge changes between LK3.0.31 and XXLQL. 
 Theoretically these branches should be same - but probably they won't, and only god knows what are these changes...
+
+
+EDIT.
+What's blowed up(more coming):
+error: could not apply 8dc9c79... PM / Runtime: Automatically retry failed autosuspends {lk3.0.10}
