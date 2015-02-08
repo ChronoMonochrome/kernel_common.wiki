@@ -1,9 +1,6 @@
-Some changes in ours LK3.1 tree introduced major bugs:
-- "deadsleep" issue - the phone doesn't wake up when is in deepsleep
-- wifi doesn't work
-- usb doesn't work
+Some changes in ours LK3.1 tree introduced  "deadsleep" issue - the phone doesn't wake up when is in deepsleep.
 
-As it turned out, 3.0.31(XXLQL) doesn't have these bugs. Unfortunately changes between 3.0.31 and LK3.1 are too big to try use git bisect to fix it. 
+As it turned out, 3.0.31(XXLQL) doesn't have this bugs. Unfortunately changes between 3.0.31 and LK3.1 are too big to try use git bisect to fix it. 
 For now I thinking about following fixing strategy:
 
 1) try to boot LK3.0 from android sources and check whether bug exists or not {done, all bugs presents} -> 1.2
@@ -22,3 +19,6 @@ EDIT.
 **What's blowed up(more coming):**
 
 error: could not apply 8dc9c79... PM / Runtime: Automatically retry failed autosuspends {lk3.0.10}
+
+
+EDIT2. Remained changes from 2) didn't helped - then probably some changes since lk3.1-rc1 causes bug. It also turned out that bug presents in tree from 951cc93a7493a81a47e20231441bc6cf17c98a37 - though this also might be related to merge conflicts, which occurs during merging 3_0_31 onto this.
