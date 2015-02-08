@@ -584,3 +584,48 @@ arch/arm/kernel/traps.c
 https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/bdf800c4fceb6d8dbe65471d214eb44a61f5bfc9
 
 (check for samsung changes)
+
+
+47)
+
+arch/arm/mm/fault.c
+
+??????
+
+48)
+
+arch/arm/mm/proc-v7.S
+
+https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/7665d9d2df2eb26284467c2f8591004bd511c75f
+
+https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/15eb169bfec291faf25b158cfa9842b72f7803ad
+
+https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/dc939cd835d0e2d3ff4197d6e2c017d269616d20
+
+https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/78a8f3c365b8851eb9862c54425e95bfd523f22d
+
+49)
+
+arch/arm/mm/tlb-v7.S
+
+https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/2ba564b90f4c53d7a25cdcf12c6fa15028db7bc9
+
+50)
+
+ arch/arm/vfp/entry.S
+
+https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/0dbef5cd404e7d167ee5da71320ec31452cb13fd
+
+51)
+
+ arch/arm/vfp/vfphw.S
+arch/arm/vfp/vfpmodule.c 
+
+https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/af61bdf035e2e4dd646b37b270bd558188a127c0
+https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/08409c33d6fdb43fa19d7dbdafd4f280b7835592
+
+52) arch/arm/vfp/vfpmodule.c 
+
+https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/6fb6e046190ae76725a62937d6334c7cdfa46c91
+
+
