@@ -8,11 +8,14 @@ Notes format:
 
 -------------------------------------------------------------------------
 
+1)
 
 arch/arm/Makefile
 arch/arm/boot/Makefile 
 
 https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/5fd1a2ed0ec6fb5449c71a988cc15edb8671b3d0
+
+2)
 
 arch/arm/Kconfig                        |   11 ++++
 
@@ -30,12 +33,14 @@ arch/arm/Kconfig                        |   11 ++++
 
  ARM_zImage_allow supplementing appended DTB with traditional ATAG data.patch
  
- 
+ 3)
+
 arch/arm/boot/compressed/vmlinux.lds.in
 
 https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/72bf0bce411d9df0935eb77256604212de8f89cc
 
 
+4)
  arch/arm/common/Kconfig
 
  arch/arm/common/Makefile
@@ -48,6 +53,8 @@ arch/arm/include/asm/fiq_debugger.h
 
 https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/09688d1a7adb260070d7ae1e6ff5f2e9678e0cea
 
+
+5)
 
 arch/arm/common/Kconfig
 
@@ -62,6 +69,7 @@ arch/arm/include/asm/fiq_glue.h
 https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/997e6551584471aec053826e02626c8936a99430
 
 
+6)
 
 arch/arm/common/dmabounce.c
 
@@ -76,17 +84,23 @@ arch/arm/include/asm/dma-mapping.h
 https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/0703ed2a6b260cd743adf49a8281eb064d728832
 
 
+7)
+
  arch/arm/common/gic.c
 
  https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/5dfc54e087c15f823ee9b6541d2f0f314e69cbed
  
+
+8)
  
   arch/arm/include/asm/assembler.h
 
   https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/8f51965e7033441cb10ce577d1ef2d580a80af08
   
   
-  
+
+9)
+
 arch/arm/Kconfig
 
 arch/arm/include/asm/bug.h
@@ -99,6 +113,7 @@ https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/87e040b6456fd3
 
 
 
+10)
 
  arch/arm/include/asm/cacheflush.h
 
@@ -124,6 +139,8 @@ arch/arm/mm/proc-macros.S
 https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/96714b5dfe283cd8ab13aac1f9ccb565064af152
 
 
+11)
+
  arch/arm/Kconfig
 
 arch/arm/include/asm/cputype.h
@@ -139,12 +156,16 @@ arch/arm/kernel/topology.c
 https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/c9018aab8eee24b993c12c7aff7fc99d3d73f298
 
 
+12)
+
 arch/arm/include/asm/delay.h
 
 arch/arm/lib/delay.c 
 
 https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/958c216e22e59927b49edc01bbc513b21db7611d
 
+
+13)
 
 ( arch/arm/include/asm/dma-mapping.h )
 
@@ -163,6 +184,7 @@ https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/0703ed2a6b260c
 https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/8021a4a048a85906302bd0236f3d125473be65b1
 
 
+14)
 
  arch/arm/include/asm/dma.h
 
@@ -172,14 +194,17 @@ https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/8021a4a048a859
 
  https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/fb89fcfb151698776be6c900aec8161b01990e92
  
- 
+
+16) 
  
  arch/arm/include/asm/elf.h
 
  arch/arm/kernel/elf.c 
 
  https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/e41e399ab5554c467fcef0e603033eab426536e8
- 
+
+
+17) 
 
 arch/arm/include/asm/hardirq.h
 
@@ -194,6 +219,7 @@ arch/arm/kernel/smp.c
 https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/b64f7cc09ea139549e6007b84de1f2458714774e
 
 
+18)
 
 arch/arm/include/asm/hardware/cache-l2x0.h
 
@@ -201,6 +227,8 @@ arch/arm/mm/cache-l2x0.c
 
 https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/74b6cdd9573abba116584c08003ee5e87e96ea14
 
+
+19)
 
 ( arch/arm/include/asm/hardware/coresight.h )
 
@@ -211,6 +239,8 @@ https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/0c3da535a0ed01
 https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/992cd59960f613af65f0ecea49f3380fe7cb228f
 
 
+20)
+
  arch/arm/include/asm/hwcap.h
 
 arch/arm/kernel/setup.c 
@@ -218,6 +248,9 @@ arch/arm/kernel/setup.c
 https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/254cdf8ec39653d19cce71b6622f38a6b62ac3a8
 
 https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/194a7f720f6f009867a01b760f311b68f1e81872
+
+
+21)
 
 arch/arm/include/asm/io.h
 
@@ -251,6 +284,8 @@ https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/7ef0b5717dd7ed
 
 
 
+22)
+
 arch/arm/include/asm/kprobes.h
 
 arch/arm/kernel/kprobes-arm.c
@@ -266,6 +301,8 @@ https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/c6a7d97d57ef41
 https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/e2960317d4581689bf80dbad4d75e7a59f11a3f7
 
 
+23)
+
 arch/arm/include/asm/mach/arch.h
 
 https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/85cad1b0b6409c62bce4828da2fd8a535e2148b0
@@ -274,10 +311,13 @@ https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/4fddcaebb9014b
 
 https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/a528721da08a793e0cec6ef6281d404eddd6e27b
 
+24)
+
 arch/arm/include/asm/outercache.h
 
 https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/c2c3ab729556898b501c67e5b78a2d2b0369d528
 
+25)
 
 arch/arm/include/asm/perf_event.h
 
@@ -289,6 +329,8 @@ https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/0c205cbe206546
 
 https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/14abd038a7a209193c58ee7dde01ef4bf1523a91
 
+
+26) 
 
 arch/arm/Kconfig
 
@@ -311,6 +353,7 @@ kernel/irq/irqdomain.c
 https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/08a543ad33fc188650801bd36eed4ffe272643e1
 
 
+27)
 
 arch/arm/include/asm/ptrace.h
 
@@ -322,6 +365,8 @@ https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/592201a9f154cd
 
 https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/7460bce42323df6570c7ba5091cb5201c7af1944
 
+
+28)
 
 arch/arm/common/Makefile
 
@@ -342,12 +387,16 @@ init/Kconfig
  https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/bc52cfb0c0aebaed24dab77b33477a20d4e0a430
 
  
+29)
+
 arch/arm/include/asm/smp_twd.h
 
 arch/arm/kernel/smp_twd.c 
 
 https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/2e64ac0ca64482f78d32a955dd8e49eb87582a4e
 
+
+30)
 
 arch/arm/Kconfig
 
@@ -357,6 +406,8 @@ arch/arm/kernel/process.c
 
 https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/c7b0aff44a0740eedd31b759fd08d9e25672fa76
 
+
+31)
 
  arch/arm/kernel/Makefile
 
@@ -373,6 +424,8 @@ https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/0ab4c02ddae2e1
 https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/691b2ff294a4787f3e54f5bb541570ac74bcb6f4
 
 
+32)
+
 arch/arm/include/asm/delay.h
 
 arch/arm/kernel/armksyms.c
@@ -384,6 +437,8 @@ arch/arm/lib/delay.c
 https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/7ad8c791b913fa602dcfeb597d566daa71dff7f9
 
 
+33) 
+
 Documentation/arm/kernel_user_helpers.txt
 
 arch/arm/kernel/entry-armv.S 
@@ -392,16 +447,20 @@ https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/37b8304642c7f9
 
 https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/40fb79c8a88625504857d44de1bc89dc0341e618
 
+34)
 
 arch/arm/kernel/entry-header.S
 
 https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/594810621d9605dd40b6ce42e2e188a7dd6ba27c
 
 
+35)
+
 arch/arm/kernel/hw_breakpoint.c
 
 https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/02e5d5302d571654906c181750d502c9f06d004b
 
+36)
 
 arch/arm/kernel/irq.c
 
@@ -409,6 +468,7 @@ https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/1dbfa187dad57d
 
 https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/617912440bf20497d23d01ab58076998aced3f15
 
+37)
 
 arch/arm/kernel/leds.c
 
@@ -416,6 +476,7 @@ arch/arm/kernel/process.c
 
 https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/1feb42e7fbd6549f665573c1f97673cb48805c5b
 
+38)
 
 arch/arm/kernel/machine_kexec.c
 
@@ -429,12 +490,14 @@ https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/9bac6a0efe0993
 
 https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/8280c41dc2d47aa7291cad3256f87e073ea785f8
 
+39)
 
 arch/arm/kernel/perf_event_v7.c
 
 https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/6d4eaf991c654af54a19c0fa48e0ad62cefbc37c
 
 
+40)
 
 arch/arm/Kconfig
 
@@ -451,16 +514,20 @@ https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/2d1fe03b4f144b
 (check for samsung changes)
 
 
+41)
+
 arch/arm/kernel/return_address.c
 
 https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/a55813dffeb7a0527ae29b64b3de19fab967be67
 
 
+42)
+
 arch/arm/kernel/sched_clock.c
 
 https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/f153d017ab70d2954f5456278f3cbc39e6e060f3
 
-
+43)
 
 arch/arm/include/asm/hwcap.h
 
@@ -468,6 +535,7 @@ arch/arm/kernel/setup.c
 
 https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/254cdf8ec39653d19cce71b6622f38a6b62ac3a8
 
+44)
 
 arch/arm/kernel/smp.c
 
@@ -497,7 +565,7 @@ cpu_relax();
 }
 
 
-
+45)
 
  arch/arm/kernel/smp_twd.c
 
@@ -509,6 +577,7 @@ https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/5def51b0f82793
 
 https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commit/4fd7f9b128107034fa925b6877fae3c275f0da86
 
+46)
 
 arch/arm/kernel/traps.c
 
