@@ -1,8 +1,8 @@
 Only random notes for now.
 Notes format:
 
-*changed files*
-found patches
+1) changed files
+2) found patches
 -------------------------------------------------------------------------
 
 
