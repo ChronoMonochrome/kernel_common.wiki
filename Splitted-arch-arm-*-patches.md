@@ -2,6 +2,7 @@ Only random notes for now.
 Notes format:
 
 1) changed files
+
 2) found patches
 
 
