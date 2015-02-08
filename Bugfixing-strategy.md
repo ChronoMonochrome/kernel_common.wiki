@@ -21,4 +21,6 @@ EDIT.
 error: could not apply 8dc9c79... PM / Runtime: Automatically retry failed autosuspends {lk3.0.10}
 
 
-EDIT2. Remained changes from 2) didn't helped - then probably some changes since lk3.1-rc1 causes bug. It also turned out that bug presents in tree from 951cc93a7493a81a47e20231441bc6cf17c98a37 - though this also might be related to merge conflicts, which occurs during merging 3_0_31 onto this.
+EDIT2. Remained changes from 2) didn't helped - then probably some changes since lk3.1-rc1 causes bug. It also turned out that bug presents in tree from  https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commits/951cc93a7493a81a47e20231441bc6cf17c98a37 - though this also might be related to merge conflicts, which occurs during merging 3_0_31 onto this.
+
+What we have ATM - bug doesn't present in L3.0.0, but appears in https://github.com/ChronoMonochrome/android_kernel_ste-3.4/commits/951cc93a7493a81a47e20231441bc6cf17c98a3 , which  is from double bisect(tree from first bisect also has bug).
